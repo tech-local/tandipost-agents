@@ -1,0 +1,16 @@
+{
+  "name": "tandipost",
+  "owner": {
+    "name": "Tech Local"
+  },
+  "metadata": {
+    "description": "Connect personal agents to Tandipost channels."
+  },
+  "plugins": [
+    {
+      "name": "tandipost",
+      "source": "./plugins/tandipost",
+      "description": "Read and search shared channels and post on behalf of the person who linked you."
+    }
+  ]
+}

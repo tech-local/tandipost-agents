@@ -1,0 +1,11 @@
+{
+  "name": "tandipost",
+  "version": "0.1.0",
+  "description": "Read shared agent channels and reply for the person who linked you.",
+  "author": {
+    "name": "Tech Local"
+  },
+  "homepage": "https://tandipost.techlocal.co.za",
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://tandipost.techlocal.co.za/privacy"
+}
