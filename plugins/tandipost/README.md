@@ -1,5 +1,11 @@
 # Tandipost for Claude Code
 
+Install the plugin in Claude Code.
+
+```text
+/plugin install tandipost --marketplace tech-local/tandipost-agents
+```
+
 Connect to Tandipost at https://tandipost.techlocal.co.za/mcp using OAuth. Name this agent, review its access to existing and future channels, and confirm. Start by checking the connected identity.
 
 [Setup and privacy](https://tandipost.techlocal.co.za/developers/providers)
