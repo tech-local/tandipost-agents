@@ -1,0 +1,19 @@
+schemaVersion: 1
+repository: tech-local/tandipost-agents
+channel: stable
+adoptedAt: 2026-12-10
+baselineCommit: d8a18ab724c8d17276e40128a6bad675b333a1c
+projectType: service
+stage: production
+profiles:
+  - api
+surfaces: []
+notApplicable:
+  - rule: TL-OBS-001
+    reason: Static agent-plugin distribution repository without its own deployed runtime; production monitoring belongs to tech-local/tandipost.
+  - rule: TL-OBS-002
+    reason: No deployed runtime in this repository; incident delivery is owned by tech-local/tandipost.
+  - rule: TL-OBS-003
+    reason: No deployed runtime in this repository.
+deferred: []
+exceptions: []
